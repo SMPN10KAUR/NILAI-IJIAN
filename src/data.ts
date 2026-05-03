@@ -1,0 +1,83 @@
+export interface StudentData {
+  name: string;
+  nisn: string;
+  class: string;
+  gender: 'L' | 'P';
+}
+
+export const STUDENTS_LIST: StudentData[] = [
+  // IX-A
+  { name: "Ade Sandeca", nisn: "0111235765", class: "IX-A", gender: 'L' },
+  { name: "AL. FAJRI UNTUNG SAPTIO", nisn: "0113302331", class: "IX-A", gender: 'L' },
+  { name: "ALAN IVAN ARIFIANSYAH", nisn: "0114680851", class: "IX-A", gender: 'L' },
+  { name: "Bella Vuspita", nisn: "0101432292", class: "IX-A", gender: 'P' },
+  { name: "BOJES MECKRYAN", nisn: "0114674107", class: "IX-A", gender: 'L' },
+  { name: "DAVINA AULYA JULIANTI", nisn: "0119278988", class: "IX-A", gender: 'P' },
+  { name: "DONI", nisn: "0099994805", class: "IX-A", gender: 'L' },
+  { name: "EMILIA KUNTESA", nisn: "0101218926", class: "IX-A", gender: 'P' },
+  { name: "Fanesya Ramadhani", nisn: "0117562091", class: "IX-A", gender: 'P' },
+  { name: "GEVTODEN STANAKA", nisn: "0113015800", class: "IX-A", gender: 'L' },
+  { name: "Karisa", nisn: "0119595948", class: "IX-A", gender: 'P' },
+  { name: "KEYLA AULIA IRMIDI", nisn: "0129244716", class: "IX-A", gender: 'P' },
+  { name: "KIFIN JEFRLIAN", nisn: "0117391537", class: "IX-A", gender: 'L' },
+  { name: "MARCEL WAHIT ADITIO", nisn: "0116573268", class: "IX-A", gender: 'L' },
+  { name: "Mohamad Jevisa", nisn: "0112655259", class: "IX-A", gender: 'L' },
+  { name: "NADILA NURJANA", nisn: "0114557855", class: "IX-A", gender: 'P' },
+  { name: "NAUFAL ALIEF MUSTOFHA", nisn: "0111816670", class: "IX-A", gender: 'L' },
+  { name: "RAZZIT ZEYANDA SAPUTRA", nisn: "0111170918", class: "IX-A", gender: 'L' },
+  { name: "REFTI GUSTINA", nisn: "0115511275", class: "IX-A", gender: 'P' },
+  { name: "RIZKY TRIANSYAH", nisn: "0116609340", class: "IX-A", gender: 'L' },
+  { name: "SALSA BELA UTAMI", nisn: "0112702562", class: "IX-A", gender: 'P' },
+  { name: "TATA OLEMPIA", nisn: "0118348893", class: "IX-A", gender: 'P' },
+  { name: "Vanesya Marsela", nisn: "0119168446", class: "IX-A", gender: 'P' },
+
+  // IX-B
+  { name: "ABENK DHAVSIE", nisn: "0115118733", class: "IX-B", gender: 'L' },
+  { name: "Andela First Syakia", nisn: "0117344271", class: "IX-B", gender: 'P' },
+  { name: "ARUM INDRIANI", nisn: "0114057367", class: "IX-B", gender: 'P' },
+  { name: "DONA NOVA ALFAROH", nisn: "0108189657", class: "IX-B", gender: 'P' },
+  { name: "DWI SAFITRI", nisn: "0114283271", class: "IX-B", gender: 'P' },
+  { name: "EPDI SETIAWAN", nisn: "0111127233", class: "IX-B", gender: 'L' },
+  { name: "FARHAN AL VERO", nisn: "0116488901", class: "IX-B", gender: 'L' },
+  { name: "JAYABI SENTOSA", nisn: "0105690505", class: "IX-B", gender: 'L' },
+  { name: "Julia Sintia Bela", nisn: "0118729009", class: "IX-B", gender: 'P' },
+  { name: "Kholifia Nurkhaida", nisn: "0111171293", class: "IX-B", gender: 'P' },
+  { name: "M.Lendi Saputra", nisn: "3116851349", class: "IX-B", gender: 'L' },
+  { name: "Meisya Ramadani", nisn: "0117174970", class: "IX-B", gender: 'P' },
+  { name: "MILSA JUTAUTISA", nisn: "0115675939", class: "IX-B", gender: 'P' },
+  { name: "MUHAMAT REHAN", nisn: "0082850774", class: "IX-B", gender: 'L' },
+  { name: "NATASYA ZAHRA PUTRI", nisn: "0117093255", class: "IX-B", gender: 'P' },
+  { name: "Pepsi Ayu Wandira", nisn: "0109213334", class: "IX-B", gender: 'P' },
+  { name: "PINTI", nisn: "0114487920", class: "IX-B", gender: 'P' },
+  { name: "Ramadani", nisn: "0111363396", class: "IX-B", gender: 'L' },
+  { name: "RENDI FAHROJI HARAHAP", nisn: "3113551262", class: "IX-B", gender: 'L' },
+  { name: "RIZKI PAIDIL WIHARGA", nisn: "3109383321", class: "IX-B", gender: 'L' },
+  { name: "Rizky Febrianto", nisn: "0116378622", class: "IX-B", gender: 'L' },
+  { name: "Vellysa Ranum", nisn: "0111788814", class: "IX-B", gender: 'P' },
+
+  // IX-C
+  { name: "AKSA PILALO", nisn: "0099658007", class: "IX-C", gender: 'L' },
+  { name: "ALIF AFIF ALFATA", nisn: "0113945331", class: "IX-C", gender: 'L' },
+  { name: "AYU NINGSIH", nisn: "0106225145", class: "IX-C", gender: 'P' },
+  { name: "Bunga Ria Juniarti", nisn: "0115065814", class: "IX-C", gender: 'P' },
+  { name: "Desma Putri Nengsi", nisn: "0117334488", class: "IX-C", gender: 'P' },
+  { name: "DIRGA ALFAHREZI", nisn: "0114500357", class: "IX-C", gender: 'L' },
+  { name: "FELY AFRELYA", nisn: "0119577126", class: "IX-C", gender: 'P' },
+  { name: "GESSYA LETISYA AVRILIA", nisn: "0112701026", class: "IX-C", gender: 'P' },
+  { name: "HARNES KOMALA SARI", nisn: "0107842007", class: "IX-C", gender: 'P' },
+  { name: "Keyla Latifah", nisn: "0118694146", class: "IX-C", gender: 'P' },
+  { name: "M. RAFLY AKBAR", nisn: "0119824599", class: "IX-C", gender: 'L' },
+  { name: "M.Rokyi Pratama", nisn: "0116103615", class: "IX-C", gender: 'L' },
+  { name: "MICEL QUIEN", nisn: "0109974837", class: "IX-C", gender: 'P' },
+  { name: "Muhammad Furqon Azzamy", nisn: "0119401231", class: "IX-C", gender: 'L' },
+  { name: "MUSLIAN ERO SAPUTRA", nisn: "0102449233", class: "IX-C", gender: 'L' },
+  { name: "Netri", nisn: "0114416250", class: "IX-C", gender: 'P' },
+  { name: "Olan Satria Rajasa", nisn: "0115572301", class: "IX-C", gender: 'L' },
+  { name: "OLIVIA TIARA PUTRI", nisn: "0103383155", class: "IX-C", gender: 'P' },
+  { name: "OVIA CHESYA", nisn: "0111992728", class: "IX-C", gender: 'P' },
+  { name: "PEBI ALFAHRI", nisn: "0113730088", class: "IX-C", gender: 'L' },
+  { name: "PEBRIAN AKBAR", nisn: "0104010737", class: "IX-C", gender: 'L' },
+  { name: "RANGGA SEPTAMA JUDIT", nisn: "0096698499", class: "IX-C", gender: 'L' },
+  { name: "TAUFIQ QURAHMAN", nisn: "0104658394", class: "IX-C", gender: 'L' },
+  { name: "Widy Albara", nisn: "0115792271", class: "IX-C", gender: 'L' }
+];
